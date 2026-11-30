@@ -7,6 +7,8 @@ at the top of the page, and the site header below it.
 - Project page: [drupal.org/project/amun](https://www.drupal.org/project/amun)
 - Issue queue:
   [drupal.org/project/issues/amun](https://www.drupal.org/project/issues/amun)
+- Documentation:
+  [docs.flashwebcenter.com/amun](https://docs.flashwebcenter.com/amun)
 
 
 ## Requirements
@@ -108,7 +110,7 @@ the `.info.yml` file before you enable it.
 ## Helpful links
 
 - [W3CSS Theme project page](https://www.drupal.org/project/d8w3css)
-- [W3CSS Theme documentation](https://www.drupal.org/node/2866181)
-- [Predefined color themes](https://www.w3css.flashwebcenter.com/w3css-predefined-color-themes)
-- [Amun demo site](https://www.amun.flashwebcenter.com/)
+- [W3CSS Theme documentation](https://docs.flashwebcenter.com/w3css-theme)
+- [Predefined color themes](https://w3css.flashwebcenter.com/w3css-theme/color-themes)
+- [Amun demo site](https://amun.flashwebcenter.com/)
 - [Amun issue queue](https://www.drupal.org/project/issues/amun)

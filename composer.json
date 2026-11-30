@@ -13,7 +13,8 @@
     "homepage": "https://drupal.org/project/amun",
     "support": {
         "issues": "https://drupal.org/project/issues/amun",
-        "source": "https://git.drupalcode.org/project/amun"
+        "source": "https://git.drupalcode.org/project/amun",
+        "docs": "https://docs.flashwebcenter.com/amun"
     },
     "require": {
         "drupal/d8w3css": "^3.0"
