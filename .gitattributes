@@ -1,0 +1,10 @@
+# Development files: kept in git, left out of the drupal.org release package
+# (drupal.org packages releases with git archive, which honours export-ignore).
+# Tests, the CI file and the phpcs/phpstan configs stay in the package, as
+# paragraphs_bundles does; the CI helper scripts below do not.
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/.cspell-project-words.txt export-ignore
+/.stylelintrc.json export-ignore
+/css-layers.json export-ignore
+/scripts/** export-ignore

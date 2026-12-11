@@ -53,7 +53,7 @@
 }
 
 @layer w3css.locked {
-  /* Color fixes (planning/subthemes-a11y-audit.md section 4, owner decisions 2026-11-02),
+  /* Color fixes (owner decisions 2026-11-02),
      scoped to amun's own scheme like the values above. */
   /* Nav text: dark on the orange bar (2.97:1 light text became 5.65:1). */
   .w3css-scheme-w3-theme-00017 .w3css-main-nav,
@@ -172,8 +172,7 @@
   }
 
   /* search-slide:start
-   * Shared by amun, amunet and anhur; keep the three identical
-   * (planning/scripts/check-search-slide-drift.py in the lane root).
+   * Shared by amun, amunet and anhur; keep the three identical.
    * js/amun-script.js sets amun-is-open and inert on the panel.
    */
   .search-slide-wrapper {
@@ -264,7 +263,7 @@
   }
 
   /* W3.CSS .w3-button:hover turns the text black, and the icons draw in the
-     text colour, so on a dark header they vanish. Keep the header's colour
+     text color, so on a dark header they vanish. Keep the header's color
      and show the hover as a light tint instead. */
   .w3css-header__inner > :is(.w3css-main-nav__open, .open-search):hover {
     color: inherit;
@@ -273,7 +272,7 @@
 
   /* Polish: the form is one centred row (input, search button, close) no wider
      than a reading line, a tall input with a visible border, and a filled
-     search button in the panel's own text colour. */
+     search button in the panel's own text color. */
   .search-slide-wrapper .search-slide-inner {
     max-inline-size: 64rem;
     margin: 0 auto;

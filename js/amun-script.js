@@ -8,8 +8,7 @@
  * inert, so it leaves the tab order and the accessibility tree.
  *
  * This file is identical in amun, amunet and anhur once the theme name is
- * substituted: planning/scripts/check-search-slide-drift.py in the lane root
- * compares the three copies.
+ * substituted.
  */
 ((Drupal, once) => {
   // State class on the panel; the theme's CSS animates it.
