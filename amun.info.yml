@@ -3,7 +3,7 @@ package: W3CSS
 type: theme
 base theme: drupal8_w3css_theme
 core_version_requirement: ^11.3 || ^12
-description: 'Provides a W3CSS Theme sub-theme with a sticky navigation bar above the header that holds the main menu, the account menu and a search panel.'
+description: 'Provides a W3CSS Theme sub-theme with a sticky navigation bar above the header that holds the main menu, the account menu and a search panel. <a href="https://docs.flashwebcenter.com/amun">Documentation</a>, <a href="https://amun.flashwebcenter.com">Live demo</a>'
 
 libraries:
   - amun/amun-theme-global
