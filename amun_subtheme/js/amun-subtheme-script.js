@@ -8,7 +8,7 @@
  *   Core's once() helper, so each element is set up one time.
  */
 
-(function (Drupal, once) {
+(function amunSubthemeScript(Drupal, once) {
   Drupal.behaviors.amunSubthemeBehavior = {
     // Add attach: function (context) { ... } here, using once() for anything
     // that must run only one time per element.
