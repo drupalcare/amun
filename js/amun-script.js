@@ -9,6 +9,11 @@
  *
  * This file is identical in amun, amunet and anhur once the theme name is
  * substituted.
+ *
+ * @param {Object} Drupal
+ *   The Drupal global object.
+ * @param {Function} once
+ *   Core's once() helper, so each element is set up one time.
  */
 ((Drupal, once) => {
   // State class on the panel; the theme's CSS animates it.

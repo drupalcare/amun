@@ -1,6 +1,11 @@
 /**
  * @file
  * This file is to add any custom js for the amun sub-theme.
+ *
+ * @param {Object} Drupal
+ *   The Drupal global object.
+ * @param {Function} once
+ *   Core's once() helper, so each element is set up one time.
  */
 
 (function (Drupal, once) {
